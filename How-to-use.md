@@ -136,3 +136,11 @@ Explanation (each rows are separated by a /):
 * 4P3: White pawn on the 3rd rank.
 * PPP2PPP: White pawns on the 2nd rank.
 * RNB1KBNR: White's pieces (from left to right) on the 1st rank
+
+You can eventually put in the end of the line the outcome, in this case Checkmate. You can put : 
+* Checkmate White
+* Checkmate Black
+* Check Black
+* Check White
+* Nothing
+* Stalemate
