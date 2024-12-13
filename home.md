@@ -3,6 +3,7 @@ Welcome to the MyTorch wiki!
 - How to use https://github.com/FppEpitech/MyTorch/wiki/How-to-use
 - Configuration guide https://github.com/FppEpitech/MyTorch/wiki/Neural-Network-Configuration-Guide
 
+# Summary
 - [Introduction](#introduction)
 - [Features](#features)
 - [How to Use](#how-to-use)
