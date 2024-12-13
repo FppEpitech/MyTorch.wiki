@@ -9,7 +9,7 @@ My_Torch is a neural network toolkit designed for chess state analysis. It consi
 
 1. Clone the repository:
 ```bash
-git clone <repository_url>
+git clone git@github.com:FppEpitech/MyTorch.git
 cd my_torch
 ```
 
