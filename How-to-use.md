@@ -120,3 +120,19 @@ The program exits with code 84 if:
 - File not found
 - Invalid file format
 - Neural network errors
+
+## FEN (Forsyth-Edwards Notation)
+FEN is a standard notation used to describe the state of a chess game. It encodes the position of pieces, the player to move, castling rights, en passant possibilities, half-move clock, and full-move number.
+
+For example, the FEN:
+`rnbqkbnr/pppp2pp/8/4pp1Q/3P4/4P3/PPP2PPP/RNB1KBNR b KQkq - 1 3 Checkmate`
+
+Explanation:
+rnbqkbnr: Black's pieces (from left to right) on the 8th rank.
+pppp2pp: Black's pawns on the 7th rank.
+8: Empty 6th rank.
+4pp1Q: Black pawns and a White Queen on the 5th rank.
+3P4: White pawn on the 4th rank.
+4P3: White pawn on the 3rd rank.
+PPP2PPP: White pawns on the 2nd rank.
+RNB1KBNR: White's pieces (from left to right) on the 1st rank
