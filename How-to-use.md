@@ -42,8 +42,6 @@ This generates:
 - `basic_network_2.nn`
 - `basic_network_3.nn`
 
-For configuration file format, see [NETWORK_CONFIG.md](NETWORK_CONFIG.md)
-
 ## Network Analyzer
 
 ### Usage
